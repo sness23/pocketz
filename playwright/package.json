@@ -1,0 +1,12 @@
+{
+  "name": "pocketz-playwright-handler",
+  "version": "1.0.0",
+  "description": "Playwright download handler for Pocketz",
+  "main": "download-handler.js",
+  "scripts": {
+    "start": "node download-handler.js"
+  },
+  "dependencies": {
+    "playwright": "^1.40.0"
+  }
+}
